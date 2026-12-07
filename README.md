@@ -12,9 +12,9 @@ programlarında yer aldım. Gerçek dünya problemlerine modern araçlar ve disi
 
 ## 🛠️ Teknolojiler
 
-**Diller:** C++ · Python · JavaScript / TypeScript · Kotlin
-**Mobil & Web:** Android SDK · Jetpack Compose · Room · DataStore · FastAPI · Next.js · React · HTML/CSS · Tailwind
-**Araçlar:** Git/GitHub · Docker · Bilgisayarlı Görü · IoT & Donanım (Arduino, ESP8266) · Yerel LLM'ler (Ollama)
+- **Diller:** C++ · Python · JavaScript / TypeScript · Kotlin
+- **Mobil & Web:** Android SDK · Jetpack Compose · Room · DataStore · FastAPI · Next.js · React · HTML/CSS · Tailwind
+- **Araçlar:** Git/GitHub · Docker · Bilgisayarlı Görü · IoT & Donanım (Arduino, ESP8266) · Yerel LLM'ler (Ollama)
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
